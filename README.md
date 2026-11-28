@@ -1,3 +1,5 @@
+Status: Working
+
 English | [简体中文](README.zh-CN.md) | [Русский](README.ru.md)
 
 # <img src="extension/images/logo.png" alt="" width="42"> EasyEDA Copilot
